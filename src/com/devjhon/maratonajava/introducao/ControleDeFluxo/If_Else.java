@@ -1,9 +1,9 @@
-package com.devjhon.maratonajava.introducao;
+package com.devjhon.maratonajava.introducao.ControleDeFluxo;
 
-public class ControleDeFluxo {
+public class If_Else {
     public static void main(String[] args) {
         ifElse();
-        switchCase();
+
     }
 
 
@@ -28,18 +28,4 @@ public class ControleDeFluxo {
 
     }
 
-
-
-
-    public static void switchCase(){
-        int mes = 1;
-        switch (mes){
-            case 1: System.out.println("Janeiro");
-                break;
-            case 2: System.out.println("Fevereiro");
-                break;
-            case 3: System.out.println("Março");
-                break;
-        }
-    }
 }
