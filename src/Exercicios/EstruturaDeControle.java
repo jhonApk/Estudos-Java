@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class EstruturaDeControle {
     public static void main(String[] args) {
-        imparPares();
+        tabuada();
     }
 
 
