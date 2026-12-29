@@ -29,7 +29,7 @@ public class switchCase {
 
         switch(numero){
             case 1:
-                System.out.printf("Segunda");
+                System.out.println("Segunda");
                 break;
             case 2:
                 System.out.println("Terça");
